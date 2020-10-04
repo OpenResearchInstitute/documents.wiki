@@ -2,3 +2,23 @@
 
 ## Update your team membership here
 
+### Digital Multiplexing Transponder Teams
+
+**DMT Build/Integration Team**
+
+**DMT Security, Authentication, Authorization Team**
+Paul Williamson - Lead
+
+**DMT MSoC Realtime Processing Unit (ARM R5 x 2(or lockstep)) RPU Team**
+
+**DMT Application Processing Unit (ARM A53 x 2 or x4) APU Team**
+
+**DMT Field Programmable Gate Array (FPGA) Team**
+
+**DMT Radio Frequency (RF) Team**
+
+**DMT Printed Circuit Board Assembly (PCBA) Team**
+Michelle Thompson - purchaser
+
+**DMT Project Management Team**
+Wally Ritchie - Principal Investigator
