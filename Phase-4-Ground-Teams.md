@@ -6,7 +6,7 @@
 
 **DMT Build/Integration Team**
 
-**DMT Security, Authentication, Authorization Team**
+**DMT Acquisition, Access, Authentication, Authorization (AAAA) Team**
 
 Paul Williamson - Lead
 
