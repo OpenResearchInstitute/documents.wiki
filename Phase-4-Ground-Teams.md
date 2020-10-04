@@ -7,6 +7,7 @@
 **DMT Build/Integration Team**
 
 **DMT Security, Authentication, Authorization Team**
+
 Paul Williamson - Lead
 
 **DMT MSoC Realtime Processing Unit (ARM R5 x 2(or lockstep)) RPU Team**
@@ -18,7 +19,9 @@ Paul Williamson - Lead
 **DMT Radio Frequency (RF) Team**
 
 **DMT Printed Circuit Board Assembly (PCBA) Team**
-Michelle Thompson - purchaser
+
+Michelle Thompson - contracts, purchasing
 
 **DMT Project Management Team**
+
 Wally Ritchie - Principal Investigator
