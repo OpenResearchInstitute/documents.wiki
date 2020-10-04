@@ -10,7 +10,7 @@
 
 Paul Williamson - Lead
 
-**DMT MSoC Realtime Processing Unit (ARM R5 x 2(or lockstep)) RPU Team**
+**DMT MPSoC Realtime Processing Unit (ARM R5 x 2(or lockstep)) RPU Team**
 
 **DMT Application Processing Unit (ARM A53 x 2 or x4) APU Team**
 
