@@ -16,7 +16,11 @@ Paul Williamson - Lead
 
 **DMT Field Programmable Gate Array (FPGA) Team**
 
+Thomas Parry (yrrapt)
+
 **DMT Radio Frequency (RF) Team**
+
+Thomas Parry (yrrapt)
 
 **DMT Printed Circuit Board Assembly (PCBA) Team**
 
