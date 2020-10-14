@@ -2,7 +2,7 @@
 
 ## Update your team memberships here
 
-### Digital Multiplexing Transponder Teams
+# Digital Multiplexing Transponder Team
 
 **DMT Build/Integration Team**
 
@@ -30,7 +30,7 @@ Michelle Thompson - contracts, purchasing
 
 Wally Ritchie - Principal Investigator
 
-### Phase 4 Ground
+# Phase 4 Ground
 
 **5 GHz RF**
 
@@ -62,7 +62,7 @@ Michelle Thompson - product owner
 
 Douglas Quagliana - advisor
 
-### Remote Labs
+# Remote Labs
 
 Paul Williamson - operations
 
