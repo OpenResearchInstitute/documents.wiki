@@ -1,6 +1,6 @@
 # Teams Wiki
 
-## Update your team membership here
+## Update your team memberships here
 
 ### Digital Multiplexing Transponder Teams
 
@@ -29,3 +29,43 @@ Michelle Thompson - contracts, purchasing
 **DMT Project Management Team**
 
 Wally Ritchie - Principal Investigator
+
+### Phase 4 Ground
+
+**5 GHz RF**
+
+Courtney Duncan - SBMS Liasion
+
+Julian White - advisor
+
+**10 GHz RF**
+
+Paul Wade - feed design
+
+Kent Britain - antenna advisor
+
+**Digital Board**
+
+Phil Karn - advisor
+
+Thomas Parry (yrrapt)
+
+Michelle Thompson
+
+Paul Williamson
+
+**User Experience (UX)**
+
+Michelle Thompson - product owner
+
+**User Interface**
+
+Douglas Quagliana - advisor
+
+### Remote Labs
+
+Paul Williamson - operations
+
+Michelle Thompson - test technician, contracts, purchasing
+
+Wally Ritchie - design, documentation
