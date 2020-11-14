@@ -6,6 +6,10 @@
 
 **DMT Build/Integration Team**
 
+Mike Murphree
+
+Alan Rich
+
 **DMT Acquisition, Access, Authentication, Authorization (AAAA) Team**
 
 Paul Williamson - Lead
@@ -14,11 +18,17 @@ Paul Williamson - Lead
 
 **DMT Application Processing Unit (ARM A53 x 2 or x4) APU Team**
 
+Steve Conklin
+
+Ahmet Inan
+
 **DMT Field Programmable Gate Array (FPGA) Team**
 
 Thomas Parry (yrrapt)
 
 Andre Souto (suoto)
+
+Anshul Makkar
 
 **DMT Radio Frequency (RF) Team**
 
@@ -27,6 +37,8 @@ Thomas Parry (yrrapt)
 **DMT Printed Circuit Board Assembly (PCBA) Team**
 
 Michelle Thompson - contracts, purchasing
+
+Keith Wheeler
 
 **DMT Project Management Team**
 
@@ -40,11 +52,15 @@ Courtney Duncan - SBMS Liasion
 
 Julian White - advisor
 
+Kerry Banke
+
 **10 GHz RF**
 
 Paul Wade - feed design
 
 Kent Britain - antenna advisor
+
+Kerry Banke
 
 **Digital Board**
 
@@ -71,3 +87,5 @@ Paul Williamson - operations
 Michelle Thompson - test technician, contracts, purchasing
 
 Wally Ritchie - design, documentation
+
+Steve Conklin - applications
