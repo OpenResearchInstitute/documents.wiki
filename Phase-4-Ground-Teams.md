@@ -6,7 +6,9 @@
 
 **DMT Build/Integration Team**
 
-Mike Murphree
+Thomas Savarino - thermal
+
+Mike Murphree - radiation
 
 Alan Rich
 
