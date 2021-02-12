@@ -16,6 +16,8 @@ Alan Rich
 
 Paul Williamson - Lead
 
+Tilak Marupilla
+
 **DMT MPSoC Realtime Processing Unit (ARM R5 x 2(or lockstep)) RPU Team**
 
 **DMT Application Processing Unit (ARM A53 x 2 or x4) APU Team**
@@ -34,6 +36,8 @@ Andre Souto (suoto)
 
 Anshul Makkar
 
+Alex Wege
+
 **DMT Radio Frequency (RF) Team**
 
 Thomas Parry (yrrapt)
@@ -42,7 +46,7 @@ Thomas Parry (yrrapt)
 
 Michelle Thompson - contracts, purchasing
 
-Keith Wheeler
+Keith Wheeler - manufacturing
 
 **DMT Project Management Team**
 
@@ -56,7 +60,9 @@ Courtney Duncan - SBMS Liasion
 
 Julian White - advisor
 
-Kerry Banke
+Kerry Banke - advisor, prototyping
+
+Drew Arnett - test, prototyping
 
 **10 GHz RF**
 
@@ -64,7 +70,9 @@ Paul Wade - feed design
 
 Kent Britain - antenna advisor
 
-Kerry Banke
+Kerry Banke - advisor, prototyping
+
+Drew Arnett - test, prototyping
 
 **Digital Board**
 
