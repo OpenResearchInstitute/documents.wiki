@@ -36,7 +36,11 @@ Andre Souto (suoto)
 
 Anshul Makkar
 
-Alex Wege
+Aaron Olivarez - OpenCPI
+
+Douglas Quagliana - GNU Radio
+
+Alex Wege 
 
 **DMT Radio Frequency (RF) Team**
 
@@ -50,13 +54,16 @@ Keith Wheeler - manufacturing
 
 **DMT Project Management Team**
 
-Wally Ritchie - Principal Investigator
+Michelle Thompson - Acting Principal Investigator
+
+Wally Ritchie (SK) - Principal Investigator
+
 
 # Phase 4 Ground
 
-**5 GHz RF**
+**5 and 10 GHz RF**
 
-Courtney Duncan - SBMS Liasion
+Courtney Duncan - SBMS Liasion, advisor
 
 Julian White - advisor
 
@@ -64,19 +71,13 @@ Kerry Banke - advisor, prototyping
 
 Drew Arnett - test, prototyping
 
-**10 GHz RF**
+Robert Carter - advisor, components
 
 Paul Wade - feed design
 
 Kent Britain - antenna advisor
 
-Kerry Banke - advisor, prototyping
-
-Drew Arnett - test, prototyping
-
 **Digital Board**
-
-Phil Karn - advisor
 
 Thomas Parry (yrrapt)
 
@@ -98,6 +99,6 @@ Paul Williamson - operations
 
 Michelle Thompson - test technician, contracts, purchasing
 
-Wally Ritchie - design, documentation
+Wally Ritchie (SK) - design, documentation
 
 Steve Conklin - applications
